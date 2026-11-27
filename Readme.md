@@ -151,6 +151,20 @@ The field workflow was designed to connect operational activities with the infra
 
 The repository also includes technical documentation related to PTE field implementation procedures.
 
+### QField Mobile Application
+
+The project integrates QField to support mobile GIS operations and field data collection.
+
+**General Mobile GIS View**
+
+![QField General View](screenshots/Screenshot_20261127_124610.jpg)
+
+**Infrastructure Attribute Data Collection**
+
+![QField Attribute Data](screenshots/Screenshot_20261127_124720.jpg)
+
+These views demonstrate the use of the mobile GIS environment for accessing infrastructure information and managing spatial attribute data during field operations.
+
 ## 9. Python Utilities
 
 Auxiliary Python scripts were developed to support data preparation and organization.
