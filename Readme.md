@@ -70,6 +70,20 @@ QGIS provides the desktop GIS environment, while QField supports the mobile fiel
 
 Database functions, triggers and views implement predefined operational rules and automate specific processes.
 
+## 4.1. GIS System Visualization
+
+### General Infrastructure Overview
+
+The first view provides a territorial overview of the project, showing the location of the fiber-optic cabinet within its geographic context.
+
+![General Infrastructure Overview](screenshots/sig_1.png)
+
+### Detailed Infrastructure View
+
+The second view focuses on the sample work area, showing the geographic detail and the infrastructure associated with the selected cabinet.
+
+![Detailed Infrastructure View](screenshots/sig_2.png)
+
 ## 5. Infrastructure Data Model
 
 The database was structured to represent the main components and relationships of a fiber-optic infrastructure network.
@@ -178,16 +192,21 @@ The repository documents the system architecture and its technical implementatio
 ## 12. Repository Structure
 
 ```text
-cartography/    Cartographic resources and maps
-database/       Database exports, SQL scripts and ERD
-dcim/           Infrastructure photographs
-docs/           Technical and operational documentation
-qfield/         Mobile GIS project
-qgis/           QGIS project, styles and layouts
-screenshots/    System screenshots and demonstrations
-scripts/        Auxiliary Python utilities
+fiber-infrastructure-management/
+│
+├── cartography/       Cartographic resources, maps and raster data
+├── database/
+│   ├── documentation/ Database diagrams and technical documentation
+│   ├── exports/       Database schema and sample data
+│   └── sql/           SQL scripts, functions, triggers and views
+├── docs/              Technical and operational documentation
+├── field_photos/      Infrastructure field photographs
+├── qfield/            Mobile GIS project and field data
+├── qgis/              QGIS project, styles and layouts
+├── screenshots/       System screenshots and demonstrations
+├── scripts/           Auxiliary Python utilities
+└── README.md          Project documentation
 ```
-
 ## 13. Project Status
 
 The core infrastructure management solution has been implemented and is operational in its intended local development environment.
