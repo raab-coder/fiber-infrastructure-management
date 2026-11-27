@@ -158,13 +158,13 @@ The project integrates QField to support mobile GIS operations and field data co
 **General Mobile GIS View**
 
 <p align="center">
-  <img src="screenshots/Screenshot_20261127_124610.jpg" width="350" alt="QField General Mobile GIS View">
+  <img src="screenshots/Screenshot_20261127_124610.jpg" width="280" height="380" style="object-fit: contain;" alt="QField General Mobile GIS View">
 </p>
 
 **Infrastructure Attribute Data Collection**
 
 <p align="center">
-  <img src="screenshots/Screenshot_20261127_124720.jpg" width="350" alt="QField Infrastructure Attribute Data">
+  <img src="screenshots/Screenshot_20261127_124720.jpg" width="280" height="380" style="object-fit: contain;" alt="QField Infrastructure Attribute Data">
 </p>
 
 These views demonstrate the use of the mobile GIS environment for accessing infrastructure information and managing spatial attribute data during field operations.
